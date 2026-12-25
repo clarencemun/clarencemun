@@ -1,18 +1,34 @@
-# Welcome to Clarence's Code Hub 👋
+# Hi, I'm Clarence 👋
 
-## About Me
-Greetings! I'm a passionate business and people developer with a deep interest in data-driven innovation. With extensive experience in business development, leadership, and stakeholder management, I've recently ventured into the fascinating world of data science.
+**Business and people developer who builds practical generative AI apps.**
 
-This is my digital playground where I experiment with code, explore cutting-edge technologies, and share the results of my data science endeavors. Feel free to dive into my repositories and witness the fusion of my established expertise with my new passion for data.
+My background is in business development, leadership and stakeholder management. I trained in data science at General Assembly, and since then I've been turning everyday work problems into small AI tools that people actually use.
 
-For a comprehensive overview of my data science projects, please visit <a href="https://clarencemun.github.io/#">my portfolio page</a>. You can also learn more about my professional background on <a href="https://www.linkedin.com/in/clarencemun/">my LinkedIn profile</a>.
+I believe business success = people × data.
 
-## Technologies I Use
-- Python
-- SQL
-- TensorFlow
-- PyTorch
+🌐 [Portfolio](https://clarencemun.github.io/) · 💼 [LinkedIn](https://www.linkedin.com/in/clarencemun/)
 
-## My GitHub Stats
-![Clarence's GitHub stats](https://github-readme-stats.vercel.app/api?username=clarencemun&show_icons=true)
+## What I'm building
 
+Generative AI apps I've designed and built for my company. The source is private, so these are described here rather than linked.
+
+| App | What it does | Built with |
+| --- | --- | --- |
+| **Link-Inked** ([open app](https://linkinked.streamlit.app/)) | Turns the day's news into ready-to-post LinkedIn comments from any professional persona. Pulls headlines from seven sources, removes duplicate stories, shortlists the most engaging, then writes a first-person take that cites the article. | Streamlit, OpenRouter, Ollama |
+| **nocap copy** | Distils marketing copy into a punchy four-to-eight-word Gen Z tagline, generating candidates in parallel and filtering near-duplicates. | Streamlit, OpenRouter |
+| **TaleR Swift** ([open app](https://talerswift.streamlit.app/) · [demo](https://www.youtube.com/watch?v=Pzpx6PjmXsY)) | Writes children's stories in English, Chinese or Malay, then illustrates them and reads them aloud. | Streamlit, OpenRouter, gTTS |
+
+## Data science projects
+
+From General Assembly's Data Science Immersive.
+
+- [Diabetes Predictor](https://github.com/clarencemun/GA_proj4_Diabetes-Predictor--MOH): flags Singaporeans at high risk of diabetes and suggests healthier food choices. TensorFlow, SVM, XGBoost.
+- [Data-Driven Marketing: Omega Watches](https://github.com/clarencemun/GA_proj3_Data-Driven-Marketing--Omega-Watches): NLP to judge how well taglines fit a brand. Random Forest, Naive Bayes, web scraping.
+- [HDB Resale Price Predictor](https://github.com/clarencemun/GA_proj2_HDB-resale-price-predictor): estimates resale values and finds flats near preferred primary schools. Linear regression, GridSearchCV.
+- [Weather & Construction Fatalities](https://github.com/clarencemun/GA_proj1_Weather-Construction-Fatalities): how heat and weather relate to construction worker deaths. Pandas, Seaborn.
+
+## Toolbox
+
+- **Generative AI:** prompt design, persona and tone control, multi-model routing with OpenRouter, local models with Ollama
+- **Apps:** Python, Streamlit, web scraping
+- **Data science:** SQL, Pandas, scikit-learn, XGBoost, TensorFlow, PyTorch, NLP
