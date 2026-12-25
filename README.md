@@ -1,16 +1,16 @@
 # Hi, I'm Clarence 👋
 
-**Business and people developer who builds practical generative AI apps.**
+**Messy data in. Working tools out.**
 
-My background is in business development, leadership and stakeholder management. I trained in data science at General Assembly, and since then I've been turning everyday work problems into small AI tools that people actually use.
+I'm a business analyst, AI pragmatist and rapid prototypist in Singapore. I help SMEs make sense of their data, simplify the work around it and turn ideas into tools people use every day.
 
-I believe business success = people × data.
+I spent more than fifteen years at Sony Electronics in retail operations, commercial management, recruitment and people development, then retrained in data science at General Assembly and found my way back to making things.
 
 🌐 [Portfolio](https://clarencemun.github.io/) · 💼 [LinkedIn](https://www.linkedin.com/in/clarencemun/)
 
 ## What I'm building
 
-Generative AI apps I've designed and built for my company. The source is private, so these are described here rather than linked.
+Generative AI apps I've designed and built end to end. The source is private, so these are described here rather than linked.
 
 | App | What it does | Built with |
 | --- | --- | --- |
@@ -31,4 +31,5 @@ From General Assembly's Data Science Immersive.
 
 - **Generative AI:** prompt design, persona and tone control, multi-model routing with OpenRouter, local models with Ollama
 - **Apps:** Python, Streamlit, web scraping
+- **Business:** business analysis, workflow design, commercial management, people development
 - **Data science:** SQL, Pandas, scikit-learn, XGBoost, TensorFlow, PyTorch, NLP
