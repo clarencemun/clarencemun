@@ -15,7 +15,7 @@ Generative AI apps I've designed and built end to end. The source is private, so
 | App | What it does | Built with |
 | --- | --- | --- |
 | **Link-Inked** ([open app](https://linkinked.streamlit.app/)) | Turns the day's news into ready-to-post LinkedIn comments from any professional persona. Pulls headlines from seven sources, removes duplicate stories, shortlists the most engaging, then writes a first-person take that cites the article. | Streamlit, OpenRouter, Ollama |
-| **nocap copy** | Distils marketing copy into a punchy four-to-eight-word Gen Z tagline, generating candidates in parallel and filtering near-duplicates. | Streamlit, OpenRouter |
+| **nocap copy** ([open app](https://nocapcopy.streamlit.app/)) | Distils marketing copy into a punchy four-to-eight-word Gen Z tagline, generating candidates in parallel and filtering near-duplicates. | Streamlit, OpenRouter |
 | **TaleR Swift** ([open app](https://talerswift.streamlit.app/) · [demo](https://www.youtube.com/watch?v=Pzpx6PjmXsY)) | Writes children's stories in English, Chinese or Malay, then illustrates them and reads them aloud. | Streamlit, OpenRouter, gTTS |
 
 ## Data science projects
