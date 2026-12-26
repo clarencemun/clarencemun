@@ -20,12 +20,12 @@ Generative AI apps I've designed and built end to end. The source is private, so
 
 ## Data science projects
 
-From General Assembly's Data Science Immersive.
+Begun at General Assembly's Data Science Immersive in 2024, and since rebuilt from scratch.
 
-- [Diabetes Predictor](https://github.com/clarencemun/GA_proj4_Diabetes-Predictor--MOH): flags Singaporeans at high risk of diabetes and suggests healthier food choices. TensorFlow, SVM, XGBoost.
-- [Data-Driven Marketing: Omega Watches](https://github.com/clarencemun/GA_proj3_Data-Driven-Marketing--Omega-Watches): NLP to judge how well taglines fit a brand. Random Forest, Naive Bayes, web scraping.
-- [HDB Resale Price Predictor](https://github.com/clarencemun/GA_proj2_HDB-resale-price-predictor): estimates resale values and finds flats near preferred primary schools. Linear regression, GridSearchCV.
-- [Weather & Construction Fatalities](https://github.com/clarencemun/GA_proj1_Weather-Construction-Fatalities): how heat and weather relate to construction worker deaths. Pandas, Seaborn.
+- [Screening for diabetes from a questionnaire](https://github.com/clarencemun/GA_proj4_Diabetes-Predictor--MOH): from sixteen self-reported answers, flags four in five people with diabetes (AUC 0.82). A filter for who should be offered a blood test, not a diagnosis. Logistic regression, scikit-learn.
+- [What Omega and Cartier owners talk about](https://github.com/clarencemun/GA_proj3_Data-Driven-Marketing--Omega-Watches): about 25,000 watch-forum posts analysed to show which themes belong to each brand, with an app that checks a draft line against owner language. NLP, sentiment, topic analysis.
+- [HDB resale valuer for families](https://github.com/clarencemun/GA_proj2_HDB-resale-price-predictor): values a resale flat to within 3% on later sales it had not seen, and finds no price premium just inside a popular school's 1 km line. LightGBM, backtesting.
+- [Weather and workplace deaths](https://github.com/clarencemun/GA_proj1_Weather-Construction-Fatalities): a case-crossover study of 93 fatal incidents that finds no link with hotter or wetter days. Conditional logistic regression, power analysis.
 
 ## Toolbox
 
