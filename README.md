@@ -32,4 +32,4 @@ Begun at General Assembly's Data Science Immersive in 2024, and since rebuilt fr
 - **Generative AI:** prompt design, persona and tone control, multi-model routing with OpenRouter, local models with Ollama
 - **Apps:** Python, Streamlit, web scraping
 - **Business:** business analysis, workflow design, commercial management, people development
-- **Data science:** SQL, Pandas, scikit-learn, XGBoost, TensorFlow, PyTorch, NLP
+- **Data science:** SQL, Pandas, scikit-learn, LightGBM, statsmodels, NLP
