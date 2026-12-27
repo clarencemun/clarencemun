@@ -47,6 +47,14 @@ Smaller and more playful than the work above. I built them to learn what languag
 | **nocap copy** ([open app](https://nocapcopy.streamlit.app/)) | Gives a campaign line a Gen Z rewrite at three slang levels, with the plain English alongside it. | Streamlit, OpenRouter |
 | **TaleR Swift** ([open app](https://talerswift.streamlit.app/)) | Writes children's stories in English, Chinese or Malay, then illustrates them and reads them aloud. | Streamlit, OpenRouter, gTTS |
 
+## Thoughts
+
+[Short pieces on AI, data and work](https://mun.sg/thoughts/), usually prompted by something in the news. Each began as a LinkedIn post. Recent ones:
+
+- [Loud working or poor management?](https://mun.sg/thoughts/loud-working-or-poor-management/)
+- [What if the value of stolen data is changing?](https://mun.sg/thoughts/stolen-data/)
+- ["You don't need AI for this."](https://mun.sg/thoughts/you-dont-need-ai-for-this/)
+
 ## About
 
 I spent more than fifteen years at Sony Electronics in Singapore, in retail operations, commercial management, recruitment and people development. In 2024 I retrained in data science and found my way back to making things. Now I work as a consultant with Singapore SMEs.
